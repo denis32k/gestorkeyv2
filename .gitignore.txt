@@ -1,9 +1,0 @@
-node_modules/
-.env
-.env.*
-database/*.db
-storage/uploads/
-storage/logs/
-dist/
-build/
-*.log
