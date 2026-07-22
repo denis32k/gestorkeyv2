@@ -1,0 +1,28 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "1.6.3",
+  "type": "module",
+  "scripts": {
+    "dev": "prisma generate && prisma db push && tsx watch src/server.ts",
+    "build": "prisma generate && tsc -p tsconfig.json",
+    "typecheck": "prisma generate && tsc -p tsconfig.json --noEmit --pretty false",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.1",
+    "@prisma/client": "^6.8.2",
+    "bcryptjs": "^3.0.2",
+    "fastify": "^5.3.3",
+    "jsonwebtoken": "^9.0.2",
+    "pino-pretty": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/node": "^22.15.21",
+    "prisma": "^6.8.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
